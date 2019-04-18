@@ -1,0 +1,9 @@
+Lisäosan käyttö on melko yksinkertaista. Ensimmäisellä käynnistyskerralla lisäosa aukeaa asetusvalikkoon, johon syötetään oma latauspalvelun avainkoodi ja määritetään tallennushakemisto. Molempia asetuksia voi muuttaa myös myöhemmin. Tallennushakemisto kannattaa muuttaa oletusasetuksesta johonkin helpommin löydettävään sijaintiin. Latauskoodin saa tarvittaessa tilattua [MML:n sivuilta.](http://www.maanmittauslaitos.fi/en/e-services/open-data-file-download-service/open-data-file-updating-service-interface)
+
+Asetuksien määrittämisen jälkeen aukeaa lisäosan pääikkuna. Vasemmalla puolella on listattuna kunta-aineistosta luettu lista Suomen kunnista. Oikealla puolella on Atom-syötteestä ladattu lista MTK-tuotteista. Osa tuotteista on valittu valmiiksi, näille tuotteille on määritetty valmis kuvaustekniikka.
+
+Listojen alla on painikkeita, joilla voi kytkeä eri tasojen näkyvyyden päälle tai pois. Pääikkuna sisältää myös tiedostonimi-kentän, joka määrittää tallennettavan GeoPackage-tiedoston nimen, sekä valinnan jolla saa määritettyä lisätäänkö ladatut tasot automaattisesti nykyiseen QGIS-projektiin.
+
+Käyttäjä voi valita ladattavat alueet kahdella eri tapaa: joko valitsemalla listasta haluamansa kunnat, tai valitsemalla kohteita kartalta. Kohteita voi valita kaikista lisäosan aineistoista samanaikaisesti käyttäen QGIS:n valintatyökaluja. Käyttäjä voi siis esim. valita kaksi kuntaa listalta, kaksi kuntaa kuntatasosta, kolme ruutua UTM10-ruudukolta ja yhden ruudun ENC-karttalehtijakotasolta.
+
+Prosessointi käynnistetään OK-painikkeesta. Lisäosa lataa ensin Atom-syötteestä MTK-datan GML-muodossa käyttäjien valitsemilta alueilta. Tämän jälkeen ladatut aineistot tallennetaan GeoPackage-tiedostoon ja prosessoidaan. Tallennuksen ja prosessoinnin voi halutessaan pysäyttää klikkaamalla QGIS:n alapalkissa olevaa edistymispalkkia ja lopettamalla nykyisen tehtävän.
