@@ -3,7 +3,7 @@
 Lisäosa hyödyntää Pythonin requests-kirjastoa, jota käytetään aineiston lataamiseen MML:n Atom-syötteestä. Kirjaston asentaminen onnistuu Windows-ympäristössä seuraavasti:
 
 1. Avaa QGIS:n mukana asennettava OSGeo4W Shell (pikakuvake löytyy yleensä käynnistä-valikosta)
-2. Kirjoita komennotÖ
+2. Kirjoita komennot:
 ```
 py3_env
 pip install requests
